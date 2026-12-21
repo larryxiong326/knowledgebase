@@ -86,5 +86,3 @@ Production configuration requires appropriate credentials, access controls, HTTP
 Image-only PDFs require external OCR. Production scaling, backup recovery, multilingual retrieval quality, and security controls require environment-specific validation.
 
 ## License
-
-[Add the project's verified license, if applicable.]
